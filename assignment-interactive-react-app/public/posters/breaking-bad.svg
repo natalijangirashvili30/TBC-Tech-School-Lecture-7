@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <rect width="400" height="600" fill="#1F2421"/>
+  <rect x="24" y="24" width="352" height="552" fill="none" stroke="#8C9A8E" stroke-width="1.5" opacity="0.45"/>
+  <rect x="60" y="130" width="110" height="110" fill="#2D4A3E" stroke="#A3B899" stroke-width="2"/>
+  <text x="115" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#EDEBE4">Br</text>
+  <rect x="186" y="210" width="110" height="110" fill="#2D4A3E" stroke="#A3B899" stroke-width="2"/>
+  <text x="241" y="278" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#EDEBE4">Ba</text>
+  <line x1="60" y1="430" x2="340" y2="430" stroke="#8C9A8E" stroke-width="1" opacity="0.5"/>
+  <text x="60" y="472" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#F4F1EA" letter-spacing="1">BREAKING BAD</text>
+  <text x="60" y="505" font-family="Arial, sans-serif" font-size="13" fill="#B5BDB4" letter-spacing="3">DRAMA · CRIME · 2008</text>
+</svg>

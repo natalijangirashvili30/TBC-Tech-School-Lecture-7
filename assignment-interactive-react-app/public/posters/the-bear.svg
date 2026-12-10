@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <rect width="400" height="600" fill="#232B38"/>
+  <rect x="24" y="24" width="352" height="552" fill="none" stroke="#D6D3CD" stroke-width="1.5" opacity="0.35"/>
+  <rect x="70" y="105" width="260" height="230" fill="#F5F2EB"/>
+  <line x1="100" y1="150" x2="300" y2="150" stroke="#881337" stroke-width="3"/>
+  <text x="200" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#1C1917" letter-spacing="2">THE BEAR</text>
+  <text x="200" y="258" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#57534E" letter-spacing="4">CHICAGO, IL</text>
+  <line x1="100" y1="295" x2="300" y2="295" stroke="#1C1917" stroke-width="1" opacity="0.4"/>
+  <text x="200" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#F5F2EB" letter-spacing="2">ORIGINAL SERIES</text>
+  <text x="200" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#A8B3C2" letter-spacing="3">DRAMA · COMEDY · 2022</text>
+</svg>

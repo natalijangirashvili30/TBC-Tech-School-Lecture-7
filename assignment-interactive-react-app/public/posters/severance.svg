@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <rect width="400" height="600" fill="#EAE6DF"/>
+  <rect x="24" y="24" width="352" height="552" fill="none" stroke="#292524" stroke-width="1.5" opacity="0.3"/>
+  <rect x="70" y="96" width="260" height="250" fill="#1C1917"/>
+  <circle cx="200" cy="200" r="46" fill="none" stroke="#EAE6DF" stroke-width="2"/>
+  <line x1="200" y1="96" x2="200" y2="154" stroke="#881337" stroke-width="4"/>
+  <line x1="200" y1="246" x2="200" y2="346" stroke="#881337" stroke-width="4"/>
+  <rect x="148" y="388" width="104" height="3" fill="#881337"/>
+  <text x="200" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#1C1917" letter-spacing="4">SEVERANCE</text>
+  <text x="200" y="492" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#57534E" letter-spacing="3">SCI-FI · MYSTERY · 2022</text>
+</svg>
